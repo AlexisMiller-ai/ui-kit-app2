@@ -2,6 +2,7 @@
   "expo": {
     "name": "ui-kit-app2",
     "slug": "ui-kit-app2",
+    "owner": "alexisprado",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
